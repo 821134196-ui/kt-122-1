@@ -1,0 +1,16 @@
+{
+  "default": {
+    "gridWidth": 10,
+    "gridHeight": 6,
+    "furniture": [
+      { "id": "table_1", "type": "table", "gridX": 2, "gridY": 2, "level": 1 },
+      { "id": "table_2", "type": "table", "gridX": 5, "gridY": 2, "level": 1 },
+      { "id": "table_3", "type": "table", "gridX": 2, "gridY": 4, "level": 1 },
+      { "id": "table_4", "type": "table", "gridX": 5, "gridY": 4, "level": 1 },
+      { "id": "stove_1", "type": "stove", "gridX": 8, "gridY": 1, "level": 1 },
+      { "id": "stove_2", "type": "stove", "gridX": 8, "gridY": 3, "level": 1 },
+      { "id": "counter", "type": "counter", "gridX": 8, "gridY": 5, "level": 1 },
+      { "id": "register", "type": "register", "gridX": 0, "gridY": 3, "level": 1 }
+    ]
+  }
+}

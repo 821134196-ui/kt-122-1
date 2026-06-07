@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=ZCOOL+KuaiLe&display=swap");
+
+:root {
+  font-family: "Noto Sans SC", "PingFang SC", system-ui, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #4e342e;
+  background: #fff8e1;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+body {
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(255, 202, 40, 0.15) 0%, transparent 60%),
+    linear-gradient(135deg, #fff8e1 0%, #ffe0b2 50%, #ffccbc 100%);
+  background-attachment: fixed;
+}
+
+.font-display {
+  font-family: "ZCOOL KuaiLe", cursive;
+}
+
+@layer components {
+  .btn-primary {
+    @apply px-6 py-3 bg-gradient-to-b from-warm-orange to-warm-orangeDark text-white font-display text-lg rounded-xl shadow-button hover:shadow-buttonHover hover:-translate-y-0.5 active:translate-y-1 active:shadow-none transition-all duration-150 select-none;
+  }
+
+  .btn-secondary {
+    @apply px-5 py-2.5 bg-gradient-to-b from-wood-500 to-wood-700 text-white font-body text-base rounded-lg shadow-md hover:from-wood-400 hover:to-wood-600 hover:-translate-y-0.5 active:translate-y-0.5 transition-all duration-150 select-none;
+  }
+
+  .btn-ghost {
+    @apply px-4 py-2 bg-white/60 text-wood-800 font-medium rounded-lg border-2 border-wood-300 hover:bg-white hover:border-wood-500 transition-all duration-150 select-none;
+  }
+
+  .card-panel {
+    @apply bg-white/85 backdrop-blur-sm rounded-2xl shadow-card border border-wood-200/60 p-4;
+  }
+
+  .hud-card {
+    @apply bg-gradient-to-br from-white to-wood-50 rounded-xl shadow-md px-4 py-2 border border-wood-200 flex items-center gap-2 min-w-[110px];
+  }
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: rgba(141, 110, 99, 0.1);
+  border-radius: 3px;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: rgba(141, 110, 99, 0.4);
+  border-radius: 3px;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb:hover {
+  background: rgba(141, 110, 99, 0.6);
+}

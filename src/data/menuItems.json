@@ -1,0 +1,92 @@
+[
+  {
+    "id": "fried_rice",
+    "name": "蛋炒饭",
+    "price": 18,
+    "foodCost": 5,
+    "cookTime": 8,
+    "unlockCost": 0,
+    "emoji": "🍚"
+  },
+  {
+    "id": "noodles",
+    "name": "牛肉面",
+    "price": 25,
+    "foodCost": 8,
+    "cookTime": 12,
+    "unlockCost": 0,
+    "emoji": "🍜"
+  },
+  {
+    "id": "dumplings",
+    "name": "猪肉饺子",
+    "price": 22,
+    "foodCost": 7,
+    "cookTime": 10,
+    "unlockCost": 200,
+    "emoji": "🥟"
+  },
+  {
+    "id": "burger",
+    "name": "经典汉堡",
+    "price": 32,
+    "foodCost": 12,
+    "cookTime": 14,
+    "unlockCost": 500,
+    "emoji": "🍔"
+  },
+  {
+    "id": "steak",
+    "name": "黑椒牛排",
+    "price": 68,
+    "foodCost": 30,
+    "cookTime": 22,
+    "unlockCost": 1500,
+    "emoji": "🥩"
+  },
+  {
+    "id": "sushi",
+    "name": "三文鱼寿司",
+    "price": 58,
+    "foodCost": 25,
+    "cookTime": 18,
+    "unlockCost": 1200,
+    "emoji": "🍣"
+  },
+  {
+    "id": "pizza",
+    "name": "玛格丽特披萨",
+    "price": 45,
+    "foodCost": 15,
+    "cookTime": 20,
+    "unlockCost": 800,
+    "emoji": "🍕"
+  },
+  {
+    "id": "salad",
+    "name": "凯撒沙拉",
+    "price": 28,
+    "foodCost": 8,
+    "cookTime": 5,
+    "unlockCost": 300,
+    "emoji": "🥗"
+  },
+  {
+    "id": "coffee",
+    "name": "手冲咖啡",
+    "price": 22,
+    "foodCost": 4,
+    "cookTime": 4,
+    "unlockCost": 150,
+    "emoji": "☕"
+  },
+  {
+    "id": "cake",
+    "name": "芝士蛋糕",
+    "price": 30,
+    "foodCost": 9,
+    "cookTime": 6,
+    "unlockCost": 400,
+    "emoji": "🍰"
+  }
+]

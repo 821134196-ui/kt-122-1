@@ -1,0 +1,78 @@
+{
+  "chefs": [
+    {
+      "id": "chef_alex",
+      "name": "阿力",
+      "role": "chef",
+      "level": 1,
+      "skill": { "speed": 1.0, "quality": 1.0 },
+      "salary": 120,
+      "avatar": "👨‍🍳"
+    },
+    {
+      "id": "chef_maria",
+      "name": "玛丽",
+      "role": "chef",
+      "level": 2,
+      "skill": { "speed": 1.15, "quality": 1.2 },
+      "salary": 200,
+      "avatar": "👩‍🍳"
+    },
+    {
+      "id": "chef_takeshi",
+      "name": "武师傅",
+      "role": "chef",
+      "level": 3,
+      "skill": { "speed": 1.35, "quality": 1.45 },
+      "salary": 380,
+      "avatar": "🧑‍🍳"
+    },
+    {
+      "id": "chef_gordon",
+      "name": "高登",
+      "role": "chef",
+      "level": 5,
+      "skill": { "speed": 1.7, "quality": 1.9 },
+      "salary": 700,
+      "avatar": "👨‍🍳"
+    }
+  ],
+  "waiters": [
+    {
+      "id": "waiter_li",
+      "name": "小李",
+      "role": "waiter",
+      "level": 1,
+      "skill": { "speed": 1.0, "quality": 1.0 },
+      "salary": 80,
+      "avatar": "🧑‍💼"
+    },
+    {
+      "id": "waiter_anna",
+      "name": "安娜",
+      "role": "waiter",
+      "level": 2,
+      "skill": { "speed": 1.2, "quality": 1.25 },
+      "salary": 140,
+      "avatar": "👩‍💼"
+    },
+    {
+      "id": "waiter_chen",
+      "name": "陈哥",
+      "role": "waiter",
+      "level": 3,
+      "skill": { "speed": 1.45, "quality": 1.4 },
+      "salary": 260,
+      "avatar": "👨‍💼"
+    },
+    {
+      "id": "waiter_sofia",
+      "name": "苏菲",
+      "role": "waiter",
+      "level": 4,
+      "skill": { "speed": 1.6, "quality": 1.7 },
+      "salary": 420,
+      "avatar": "👩‍💼"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "stove": {
+    "id": "stove",
+    "name": "灶台",
+    "emoji": "🔥",
+    "description": "升级灶台可提升烹饪速度",
+    "levels": [
+      { "level": 1, "cookSpeedMultiplier": 1.0, "upgradeCost": 0 },
+      { "level": 2, "cookSpeedMultiplier": 1.2, "upgradeCost": 300 },
+      { "level": 3, "cookSpeedMultiplier": 1.5, "upgradeCost": 800 },
+      { "level": 4, "cookSpeedMultiplier": 2.0, "upgradeCost": 2000 },
+      { "level": 5, "cookSpeedMultiplier": 2.8, "upgradeCost": 5000 }
+    ]
+  },
+  "fridge": {
+    "id": "fridge",
+    "name": "冰箱",
+    "emoji": "🧊",
+    "description": "升级冰箱可降低食材损耗",
+    "levels": [
+      { "level": 1, "wasteMultiplier": 1.0, "upgradeCost": 0 },
+      { "level": 2, "wasteMultiplier": 0.85, "upgradeCost": 250 },
+      { "level": 3, "wasteMultiplier": 0.7, "upgradeCost": 600 },
+      { "level": 4, "wasteMultiplier": 0.55, "upgradeCost": 1500 },
+      { "level": 5, "wasteMultiplier": 0.4, "upgradeCost": 3500 }
+    ]
+  },
+  "tables": {
+    "id": "tables",
+    "name": "店面扩张",
+    "emoji": "🏪",
+    "description": "扩大店面，增加可用座位数",
+    "levels": [
+      { "level": 1, "gridWidth": 10, "gridHeight": 6, "maxTables": 4, "upgradeCost": 0 },
+      { "level": 2, "gridWidth": 12, "gridHeight": 7, "maxTables": 6, "upgradeCost": 600 },
+      { "level": 3, "gridWidth": 14, "gridHeight": 8, "maxTables": 9, "upgradeCost": 1500 },
+      { "level": 4, "gridWidth": 16, "gridHeight": 9, "maxTables": 13, "upgradeCost": 3500 },
+      { "level": 5, "gridWidth": 18, "gridHeight": 10, "maxTables": 18, "upgradeCost": 8000 }
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "rush_hour",
+    "type": "rush_hour",
+    "name": "午餐高峰",
+    "description": "用餐高峰来临，顾客流量翻倍！",
+    "duration": 30,
+    "probability": 0.35,
+    "effect": {
+      "customerSpawnRateMultiplier": 2.2,
+      "maxPatienceMultiplier": 0.9
+    }
+  },
+  {
+    "id": "food_critic",
+    "type": "review",
+    "name": "美食评论家",
+    "description": "一位神秘美食评论家正在用餐，提供卓越服务可大幅提升声望！",
+    "duration": 25,
+    "probability": 0.12,
+    "effect": {
+      "satisfactionMultiplier": 1.5,
+      "reputationBonus": 15
+    }
+  },
+  {
+    "id": "health_inspect",
+    "type": "health_inspect",
+    "name": "卫生检查",
+    "description": "卫生局突检！若当日差评过多将被罚款。",
+    "duration": 45,
+    "probability": 0.1,
+    "effect": {
+      "angryCustomerFine": 100
+    }
+  },
+  {
+    "id": "rainy_day",
+    "type": "weather",
+    "name": "阴雨天",
+    "description": "外面下着小雨，顾客稍微减少但耐心更好。",
+    "duration": 60,
+    "probability": 0.2,
+    "effect": {
+      "customerSpawnRateMultiplier": 0.7,
+      "maxPatienceMultiplier": 1.4
+    }
+  },
+  {
+    "id": "local_festival",
+    "type": "festival",
+    "name": "本地美食节",
+    "description": "城市美食节正在举办，顾客量和消费意愿都提高了！",
+    "duration": 60,
+    "probability": 0.1,
+    "effect": {
+      "customerSpawnRateMultiplier": 1.6,
+      "priceMultiplier": 1.2,
+      "tipMultiplier": 1.5
+    }
+  }
+]
